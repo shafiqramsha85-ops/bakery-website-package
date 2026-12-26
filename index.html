@@ -610,7 +610,7 @@
 
       card.className = "bake-card";
       art.className = "bake-art";
-      image.src = product.image;
+      image.src = product.image.replace("assets/", "");
       image.alt = product.imageAlt;
       badge.className = "photo-tag";
       badge.textContent = product.badge;
